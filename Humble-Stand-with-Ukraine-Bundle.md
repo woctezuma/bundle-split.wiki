@@ -1,3 +1,4 @@
+```
 ☐ Back 4 Blood - 4.93 €
 ☐ Satisfactory - 4.24 €
 ☐ Spyro Reignited Trilogy - 2.04 €
@@ -91,3 +92,4 @@
 ☐ Yoku's Island Express - 0.08 €
 ===========
 Total: 36.37 €
+```
