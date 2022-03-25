@@ -1,4 +1,9 @@
 ```
+Bundle value: 149.75 €
+Bundle cost: 36.37 €
+
+Available:
+===========
 ☐ Back 4 Blood - 4.93 €
 ☐ Satisfactory - 4.24 €
 ☐ Spyro Reignited Trilogy - 2.04 €
